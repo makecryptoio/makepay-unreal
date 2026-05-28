@@ -1,0 +1,22 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "0.1.0",
+  "FriendlyName": "MakePay",
+  "Description": "Blueprint and C++ helpers for MakePay checkout handoffs, deep-link returns, and server-authoritative game entitlements.",
+  "Category": "Online",
+  "CreatedBy": "MakePay",
+  "CreatedByURL": "https://makepay.io",
+  "DocsURL": "https://github.com/makecryptoio/makepay-unreal#readme",
+  "SupportURL": "mailto:info@makepay.io",
+  "CanContainContent": false,
+  "IsBetaVersion": true,
+  "Installed": false,
+  "Modules": [
+    {
+      "Name": "MakePay",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
